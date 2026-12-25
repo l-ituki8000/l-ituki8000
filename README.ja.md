@@ -11,9 +11,9 @@ AIプロンプター (Claude, Grok, Zhipu, Sakana, Arena, Qwen など)
 </p>
 
 ## SNS・連絡先
-[![X (Main)](https://shields.io)](https://twitter.com/L_port8000)
-[![X (Sub)](https://shields.io)](https://twitter.com/L_port8080)
-[![Reddit](https://shields.io)](https://reddit.com/user/L_port8000/)
+[![X (Main)](https://shields.io/badge/X-@L__port8000-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/L_port8000)
+[![X (Sub)](https://shields.io/badge/X-@L__port8080-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/L_port8080)
+[![Reddit](https://shields.io/badge/Reddit-u%2FL__port8000-FF4500?style=flat-square&logo=reddit&logoColor=white)](https://reddit.com/user/L_port8000/)
 
 ## Webサイト
 - メイン: [site.l-ituki8000.workers.dev](https://site.l-ituki8000.workers.dev)
