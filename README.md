@@ -1,5 +1,8 @@
 # Hi there, I'm 一樹 / いつき / Ituki 👋
 
+[日本語](https://github.com/l-ituki8000/l-ituki8000/blob/main/README.ja.md)
+[簡体中国語](https://github.com/l-ituki8000/l-ituki8000/blob/main/README.zh-CN.md)
+
 ## About Me
 AI Prompter. (Claude, hark, Zhipu, Sakana, Arena, Qwen and so on)
 Interests: AI / Sideload / iOS Jailbreak / Local LLM / CustomROM / Linux / OpenWrt / Anonymization(Crypto, VPN, NoKYC-SIM, NoKYC-Card etc.) / Registrar(SpaceShip. Njalla) / Blender / Unity / Arduino / Electronics / C++ / Java / Python
