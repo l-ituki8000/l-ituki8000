@@ -21,5 +21,3 @@ Interests: AI / Sideload / iOS Jailbreak / Local LLM / CustomROM / Linux / OpenW
 - Secondary: [ituki.pages.dev](https://ituki.pages.dev)
 
 ---
-
-shields
