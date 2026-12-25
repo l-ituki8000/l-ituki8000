@@ -1,4 +1,4 @@
-# 你好，我是 一树 / いつき / Ituki 👋
+# 欢迎来到 一树 / いつき / Ituki 的主页 👋
 
 ## 关于我
 AI 提示词工程师 (Claude, Grok, Zhipu, Sakana, Arena, Qwen 等)
